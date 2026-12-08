@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "mdtt",
+  "version": "1.0.0",
+  "name": "Maldives TierTagger",
+  "description": "MPC player tier nametag display for Minecraft Java.",
+  "authors": ["Maldives Minecraft Community"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mdtt.client.MDTTClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
