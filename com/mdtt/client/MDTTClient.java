@@ -1,11 +1,14 @@
-package com.mdtt.client; 
 
-net.fabricmc.api.ClientModInitializer importieren; 
+package com.mdtt.client;
 
-öffentliche Klasse MDTTClient implementiert ClientModInitializer { 
+import net.fabricmc.api.ClientModInitializer;
+
+public class MDTTClient implements ClientModInitializer {
 
     @Override
-    public void onInitializeClient() { 
-        System.out.println("[MDTT] Maledives TierTagger initialisiert!"); 
+    public void onInitializeClient() {
+        System.out.println("[MDTT] Maldives TierTagger initialized!");
     }
+}
+
 }
